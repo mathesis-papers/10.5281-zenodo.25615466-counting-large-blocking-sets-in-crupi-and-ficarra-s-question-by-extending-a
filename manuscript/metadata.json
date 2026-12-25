@@ -1,0 +1,23 @@
+{
+  "id": "crupi-ficarra-2025-question-5-2",
+  "revision": 1,
+  "problem_ids": [
+    "crupi-ficarra-2025-question-5-2"
+  ],
+  "topic": "Sizes of projective blocking sets with a unique tangent at a specified point",
+  "title": "Counting large blocking sets in Crupi and Ficarra's question by extending a construction recorded by Holder",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "Complementing a construction recorded by Holder (2001, Lemma 2.26(iii), p. 47) answers Crupi and Ficarra’s Open question 5.2 (arXiv:2507.05037v2, §5, p. 12) affirmatively for every prime power q ≥ 5. We extend the construction to count blocking sets with the r∞-property of every size from q²−2q+4 to the maximum q²−q+1 in any projective plane of order q ≥ 4. A third tangent first becomes possible at the lower end of this range. In the classical plane of order q ≥ 3, one chain realizes all possible sizes starting at 2q, with the point and its unique tangent prescribed.",
+  "summary": "The classical complementary construction gives the maximum. We count sets near it by tracking the omitted points on lines through the contact and correcting for sets with two or three tangents. Written proofs give the extension, spectrum and counts. CrupiFicarra52.result proves the maximum and the strict inequality for finite fields of order q ≥ 5.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/4437caa4cb82da228b8ced66e0643ed23dc60ce5/D5/S3/Geometry/FiniteGeometry/CrupiFicarra52.lean"
+}

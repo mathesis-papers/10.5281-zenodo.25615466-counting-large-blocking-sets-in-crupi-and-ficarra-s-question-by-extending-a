@@ -1,0 +1,264 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Counting large blocking sets in Crupi and Ficarra's question by extending a construction recorded by Holder},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Finite projective planes; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Counting large blocking sets in Crupi and Ficarra's\\ question by extending a construction\\ recorded by Holder}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Complementing a construction recorded by Holder (2001, Lemma 2.26(iii),
+p.~47) answers Crupi and Ficarra's Open question 5.2
+(arXiv:2507.05037v2, \S5, p.~12) affirmatively for every prime power
+$q\ge5$. We extend the construction to count blocking sets with the
+$r_\infty$-property of every size from $q^2-2q+4$ to the maximum
+$q^2-q+1$ in any projective plane of order $q\ge4$. A third tangent
+first becomes possible at the lower end of this range. In the classical
+plane of order $q\ge3$, one chain realizes all possible sizes starting
+at $2q$, with the point and its unique tangent prescribed.
+\end{abstract}
+
+\section{The question and the endpoints}
+
+Crupi and Ficarra \cite[Open question 5.2, p.~12]{CF} ask
+\begin{quote}
+``Are there blocking sets with the $r_\infty$-property of size
+$k>3(q-1)$ in $\mathrm{PG}(2,q)$ with $q\ge5$?''
+\end{quote}
+Yes. The largest size is $q^2-q+1$, exceeding the threshold by $(q-2)^2$.
+The construction is classical. To count sets near the maximum we must
+determine how often different choices of tangent give the same set.
+
+A blocking set meets every line and contains no line. A tangent meets the
+set in just one point. The $r_\infty$-property requires a point $P$ of
+the set with a unique tangent $r_\infty$ \cite[Definitions 2.1 and 3.1,
+pp.~4--5]{CF}. A flag is an incident point and line. We say a set
+realizes the flag $(P,r_\infty)$ if $P$ belongs to the set and $r_\infty$
+is its unique tangent there.
+
+\begin{proposition}\label{ext}
+In any projective plane of finite order $q\ge3$, fix a point $P$ on a
+line $r_\infty$. Every blocking set with unique tangent $r_\infty$ at
+$P$ extends by single-point additions preserving this property to one of
+maximum size $q^2-q+1$. The complements of the maximum sets consist of
+$r_\infty\setminus\{P\}$ and $q$ noncollinear points, one on each other
+line through $P$. There are $q^q-q^2$ maximum sets for this pair.
+\end{proposition}
+\begin{proof}
+Delete $r_\infty$ to obtain the affine plane. The affine parts of the
+other $q$ lines through $P$ partition the plane into columns of size $q$.
+Call these lines vertical. Write a candidate set as $\{P\}\cup S$ with
+$S$ affine. Each column must meet $S$ to avoid a second tangent at $P$
+and contain a point outside $S$ to avoid a full projective line.
+Every nonvertical affine line must meet $S$ and already has its point
+at infinity outside the set. These conditions also suffice.
+
+Thus at least $q$ affine points are omitted. Reserve one omission per
+column and add all other missing affine points in any order. Both
+conditions persist, and the final size is $q^2-q+1$. With one omission
+per column the only obstruction is that the omissions form a nonvertical
+line. Of the $q^q$ choices exactly $q^2$ are such lines, since there are
+$q$ nonvertical directions with $q$ lines each.
+\end{proof}
+
+Holder \cite[\S2.3.1, Lemma 2.26(iii), pp.~46--47]{H} records this
+complementary configuration. On p.~46 Holder points to Hirschfeld's book
+\cite{Hi}. We refer to Chapter~13 for background and use only the blocking
+property of Holder's configuration.
+In $\mathrm{PG}(2,q)$ the affine omissions are the graph of any
+nonaffine function on the field $\mathbb F_q$ in coordinates with $P$
+vertical. For instance $x\mapsto x^2$ works since $X^2-mX-b$ has at most
+two roots for any $m,b\in\mathbb F_q$. At $q=5$ we get $21$ points
+against the threshold $12$.
+
+\begin{corollary}
+For a prime power $q\ge3$ and any point $P$ on a line $r_\infty$ in
+$\mathrm{PG}(2,q)$, the sizes of blocking sets having $r_\infty$ as
+the unique tangent at $P$ are exactly the integers from $2q$ to
+$q^2-q+1$. One nested family realizes all these sizes.
+\end{corollary}
+\begin{proof}
+The union of two intersecting nonvertical affine lines meets every
+affine line, since no line is parallel to both. It has $2q-1$ points
+and meets each column in one or two points, fewer than $q$. Adjoin $P$
+and apply Proposition~\ref{ext}. The affine example is due to Doyen
+\cite[pp.~251, 253]{BS}. Its projective form occurs in
+\cite[Lemma 2.26(i), p.~46]{H}.
+
+Conversely, let $B$ be any blocking set with unique tangent $r_\infty$
+at $P$. Then $S=B\setminus\{P\}$ meets every affine line.
+The affine lower bound of Jamison \cite{J} and of Brouwer and
+Schrijver follows by the latter's polynomial argument
+\cite[pp.~251--252]{BS}. Translate $S$ to contain $(0,0)$ and form
+\[
+ H(U,V)=\prod_{(x,y)\in S\setminus\{(0,0)\}}(1-xU-yV).
+\]
+For $(u,v)\ne(0,0)$, the line $ux+vy=1$ meets $S$ away from the origin,
+so $H(u,v)=0$. Since $H(0,0)=1$, it agrees as a function with
+$(1-U^{q-1})(1-V^{q-1})$. Reducing by $U^q=U$ and $V^q=V$ preserves
+values and cannot increase total degree. The reduced polynomial is unique. A difference of degree less than $q$ in each variable vanishing on the
+whole plane is zero by the root bound, first in $U$ for each fixed $V$,
+then in $V$ for each coefficient. Thus the reduced product has total
+degree $2(q-1)$, forcing $|S|-1\ge 2(q-1)$ and $|B|\ge 2q$.
+\end{proof}
+
+In any affine plane of order $q\ge5$, Berardi and Eugeni
+\cite[abstract and \S1, pp.~167--168]{BE} construct blocking sets of every size from
+$2q-1$ to $(q-1)^2$. These sets meet every line and contain none, so
+adjoining $P$ gives every size from $2q$ to $q^2-2q+2$ with $r_\infty$
+as the unique tangent at $P$. In $\mathrm{PG}(2,q)$, Corollary~2
+realizes this interval and the $q-1$ sizes above it in one nested
+family for the prescribed pair $(P,r_\infty)$. It also covers $q=3,4$.
+Pages 169--177 of \cite{BE}, including the projective constructions of
+Section~4, were not accessible to us. This comparison concerns only
+the interval stated on pp.~167--168.
+
+Crupi and Ficarra give the lower bound and, for $q\ge5$, minimal
+examples throughout $[2q,3(q-1)]$ \cite[Theorems 4.1 and 3.12,
+pp.~8 and 7]{CF}. Their affine correspondence for minimal sets
+\cite[Proposition 4.11, pp.~10--11]{CF} requires tangents at the other
+points. Every strict enlargement above contains a proper blocking subset
+and cannot be a blocking semioval, since a tangent at each point makes
+every point indispensable. Open question 5.3 \cite[p.~13]{CF} thus
+requires a different argument.
+
+\section{Counting without a prescribed tangent}
+
+We count omissions by column. To remove the choice of flag, we also count
+nonvertical lines on which all but one affine point are omitted.
+Write $[z^n]F$ for the coefficient of $z^n$ in the polynomial $F$.
+
+\begin{theorem}\label{count}
+Let $\Pi$ be a projective plane of finite order $q\ge4$, let
+$0\le d\le q-3$ be an integer and put $n=q+d$. In the indeterminate
+$z$ define
+\[
+ A=(1+z)^q-1-z^q,\quad B=z(1+z)^{q-1}-z^q,\quad C=(1+z)^{q-1}-1.
+\]
+Put $N=[z^n](A^q-q^2 B^q)$, $T=q^3[z^n]CB^{q-1}$ and
+\[
+ U=\begin{cases}
+ 0 & d<q-3,\\
+ q^2(q^2-q)(q-1)(q-2)/2 & d=q-3.
+ \end{cases}
+\]
+The number of distinct blocking sets of size $q^2-q+1-d$ in $\Pi$
+with a unique tangent at some point of the set is
+\[
+ (q^2+q+1)(q+1)\left(N-\frac{T}{2}+\frac{U}{3}\right).
+\]
+Each such set has at most three tangents, with distinct contacts.
+Three occur for some set exactly when $d=q-3$.
+\end{theorem}
+\begin{proof}
+Fix a flag $(P,r_\infty)$ and use the columns of Proposition~\ref{ext}.
+Let $D$ consist of the $n$ omitted affine points. Each column contributes
+a nonempty proper subset to $D$, giving the polynomial $A$ with $z$
+marking each omission. For a specified nonvertical line contained in
+$D$, each column must contribute a prescribed point, giving $B$.
+Two lines would require at least $2q-1$ omissions, whereas
+$n\le2q-3$. Subtracting once for each of the $q^2$ lines therefore
+gives exactly $N$ sets realizing the flag.
+
+An additional tangent is a nonvertical line with $q-1$ points in $D$.
+Choose this line in $q^2$ ways and its contact column in $q$ ways.
+There the point on the line must be retained, giving $C$, and each
+other column contributes $B$. A line wholly in $D$ together with
+these $q-1$ omissions would require at least $2q-2$ points. Thus $T$
+counts sets with one additional tangent distinguished.
+
+Two additional tangents require at least $2(q-1)-1=2q-3$ omissions.
+Equality forces their intersection to be an omitted affine point,
+and all omissions lie on their union. There can be no third additional
+tangent, since any further line meets that union in at most two points
+and $q-1>2$. The two contacts are distinct. Neither lies in the
+intersection column, and they must be in different columns, since a
+column containing both would have no omission.
+
+Conversely, choose an unordered pair of nonparallel nonvertical lines,
+in $q^2(q^2-q)/2$ ways. In a fixed ordering of this pair choose distinct
+contact columns away from their intersection in $(q-1)(q-2)$ ways.
+Omit their affine union except for the contacts. Each column has one or
+two omissions. No other line can be wholly omitted, and both chosen lines
+are tangents. This gives precisely $U$ sets with two additional tangents.
+
+Finally, if a set has $t$ additional tangents for the chosen flag,
+its $1+t$ contacts each have a unique tangent. Thus it occurs at
+$1+t$ flags. For $t=0,1,2$ its weight per flag in the formula is
+\[
+ 1-\frac{t}{2}+\frac{1}{3}\binom{t}{2}=\frac{1}{1+t}.
+\]
+Summing over all $(q^2+q+1)(q+1)$ flags counts each set once.
+\end{proof}
+
+\begin{corollary}
+In a projective plane of order $q\ge3$, the number of blocking sets of
+size $q^2-q+1$ with a unique tangent at some point of the set is $234$
+for $q=3$ and, for $q\ge4$, is
+\[
+ (q^2+q+1)(q+1)\left(q^q-q^2-\frac{q^3(q-1)}2\right).
+\]
+\end{corollary}
+\begin{proof}
+At $d=0$ the linear coefficients of $A,B,C$ are $q,1,q-1$,
+respectively, and $U=0$. For $q=3$ the three affine omissions form
+a triangle. The lines joining pairs of omissions are precisely the
+additional tangents. Their contacts occupy three different columns,
+so there are four possible flags per set. Proposition~\ref{ext} gives
+$13\cdot4(3^3-3^2)/4=234$.
+\end{proof}
+
+\paragraph{Formal verification.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/4437caa4cb82da228b8ced66e0643ed23dc60ce5/D5/S3/Geometry/FiniteGeometry/CrupiFicarra52.lean}{\texttt{CrupiFicarra52.lean}},
+the Lean theorem \texttt{CrupiFicarra52.result} proves the maximum
+$q^2-q+1$ and its strict excess over $3(q-1)$ for every finite field
+of order $q\ge5$, using the parabola example. The full spectrum,
+extension with prescribed point and tangent, small orders and counting
+formulas in arbitrary planes have written proofs above.
+
+\begin{thebibliography}{9}
+\bibitem{BE} L. Berardi and F. Eugeni, \emph{On blocking sets in affine planes},
+J. Geom. \textbf{22} (1984), 167--177.
+\href{https://doi.org/10.1007/BF01222841}{doi:10.1007/BF01222841}.
+\bibitem{BS} A.~E. Brouwer and A. Schrijver,
+\emph{The blocking number of an affine space},
+J. Combin. Theory Ser. A \textbf{24} (1978), 251--253.
+\href{https://doi.org/10.1016/0097-3165(78)90013-4}{doi:10.1016/0097-3165(78)90013-4}.
+\bibitem{CF} M. Crupi and A. Ficarra,
+\emph{Generalizing blocking semiovals in finite projective planes},
+\href{https://arxiv.org/pdf/2507.05037v2}{arXiv:2507.05037v2} (30 July 2025).
+All locators refer to this version. Finite Fields Appl. \textbf{108} (2025),
+102688. \href{https://doi.org/10.1016/j.ffa.2025.102688}{doi:10.1016/j.ffa.2025.102688}.
+\bibitem{Hi} J. W. P. Hirschfeld, \emph{Projective Geometries over Finite Fields},
+2nd ed., Oxford University Press, 1998. ISBN 0-19-850295-8.
+\bibitem{H} L. D. Holder, \emph{Blocking sets of conics}, PhD thesis,
+University of Colorado at Denver, 2001.
+\href{https://digital.auraria.edu/en/works/publication-dissertation/7pk2z-kq534}{Auraria Library}.
+\bibitem{J} R. E. Jamison, \emph{Covering finite fields with cosets of subspaces},
+J. Combin. Theory Ser. A \textbf{22} (1977), 253--266.
+\href{https://doi.org/10.1016/0097-3165(77)90001-2}{doi:10.1016/0097-3165(77)90001-2}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
