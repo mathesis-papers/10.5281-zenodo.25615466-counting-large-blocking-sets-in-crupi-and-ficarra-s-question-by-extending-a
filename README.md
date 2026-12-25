@@ -5,13 +5,15 @@
 Complementing a construction recorded by Holder (2001, Lemma 2.26(iii), p. 47) answers Crupi and Ficarra’s Open question 5.2 (arXiv:2507.05037v2, §5, p. 12) affirmatively for every prime power q ≥ 5. We extend the construction to count blocking sets with the r∞-property of every size from q²−2q+4 to the maximum q²−q+1 in any projective plane of order q ≥ 4. A third tangent first becomes possible at the lower end of this range. In the classical plane of order q ≥ 3, one chain realizes all possible sizes starting at 2q, with the point and its unique tangent prescribed.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25615467](https://doi.org/10.5281/zenodo.25615467)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25615466](https://doi.org/10.5281/zenodo.25615466)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [crupi-ficarra-2025-question-5-2](https://mathesis-omega-research.apps.chrono-ai.fun/papers/crupi-ficarra-2025-question-5-2?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Counting large blocking sets in Crupi and Ficarra's question by extending a construction recorded by Holder. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/crupi-ficarra-2025-question-5-2?version=1
+Haobo Ma, Wenlin Zhang (2026). Counting large blocking sets in Crupi and Ficarra's question by extending a construction recorded by Holder. Mathesis, version 1. https://doi.org/10.5281/zenodo.25615467
 
 ## Statement progress
 
